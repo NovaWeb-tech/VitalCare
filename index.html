@@ -14,521 +14,159 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- وسوم السيُو (SEO) والبحث المحلي في سوهاج -->
-    <title>فايتال كير للتمريض المنزلي والعلاج الطبيعي والحجامة في سوهاج</title>
-    <meta name="description" content="موقع فايتال كير لخدمات التمريض المنزلي، العلاج الطبيعي، العناية بالجروح، الحجامة، المساج وجهاز هيلثي ترونيك في سوهاج. رعاية صحية منزلية احترافية بأيدي متخصصين.">
-    <meta name="keywords" content="تمريض منزلي سوهاج, علاج طبيعي سوهاج, عناية بالجروح سوهاج, فايتال كير سوهاج, جهاز هيلثي ترونيك, تأهيل حركي, رعاية كبار السن سوهاج, حجامة سوهاج, مساج سوهاج">
+    <!-- وسوم SEO -->
+    <title>Vital Care | تمريض منزلي والحجامة والمساج والإبر الصينية في سوهاج</title>
+    <meta name="description" content="Vital Care تمريض منزلي سوهاج: خدمات التمريض المنزلي والعناية بالجروح وجهاز VAC، الحجامة، المساج، والإبر الصينية. الزيارات المنزلية حسب التغطية والتنسيق المسبق.">
+    <meta name="keywords" content="Vital Care, تمريض منزلي سوهاج, غيار جروح سوهاج, جهاز VAC, تركيب محاليل, الحجامة سوهاج, الحجامة الجافة, الحجامة الرطبة, المساج سوهاج, الإبر الصينية سوهاج, مستر أحمد أبو كامل">
     <meta name="geo.region" content="EG-SO">
     <meta name="geo.placename" content="Sohag">
     <link rel="canonical" href="https://dr-ahmed-kamel.github.io/ahmed-kamel/">
-
-    <!-- FontAwesome للأيقونات -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- جوجل فونتس خط تجوال -->
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-    
     <style>
-        :root {
-            --primary-color: #0d9488;
-            --primary-dark: #0f766e;
-            --secondary-color: #2563eb;
-            --accent-color: #10b981;
-            --dark-color: #0f172a;
-            --light-bg: #f0f9ff;
-            --card-bg: #ffffff;
-            --text-main: #1e293b;
-            --shadow: 0 10px 20px -5px rgba(13, 148, 136, 0.15);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Tajawal', sans-serif;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            background: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 100%);
-            color: var(--text-main);
-            line-height: 1.7;
-            padding-bottom: 90px;
-        }
-
-        /* الهيدر الرئيسي */
-        header {
-            background: linear-gradient(135deg, #0f766e, #1e40af);
-            color: #ffffff;
-            text-align: center;
-            padding: 30px 20px;
-            border-bottom-left-radius: 25px;
-            border-bottom-right-radius: 25px;
-            box-shadow: 0 8px 25px rgba(15, 118, 110, 0.25);
-        }
-
-        .header-logo {
-            width: 200px;
-            height: 200px;
-            object-fit: cover;
-            border-radius: 50%;
-            border: 3px solid rgba(255, 255, 255, 0.8);
-            margin-bottom: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-        }
-
-        header h1 {
-            font-size: 1.9rem;
-            margin-bottom: 5px;
-            font-weight: 800;
-            color: #f0fdf4;
-        }
-
-        header p {
-            font-size: 0.95rem;
-            opacity: 0.9;
-        }
-
-        .badge-container {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-top: 15px;
-        }
-
-        .badge {
-            background: rgba(255, 255, 255, 0.2);
-            backdrop-filter: blur(5px);
-            padding: 6px 16px;
-            border-radius: 20px;
-            font-size: 0.88rem;
-            border: 1px solid rgba(255, 255, 255, 0.3);
-        }
-
-        .container {
-            max-width: 1000px;
-            margin: 20px auto;
-            padding: 0 15px;
-        }
-
-        /* القائمة الرئيسية */
-        #main-menu {
-            display: block;
-            animation: fadeIn 0.4s ease-in-out;
-        }
-
-        .menu-title {
-            text-align: center;
-            margin-bottom: 20px;
-            color: var(--primary-dark);
-            font-size: 1.3rem;
-            font-weight: 700;
-        }
-
-        .nav-buttons {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 20px;
-        }
-
-        .main-btn {
-            background: var(--card-bg);
-            color: var(--primary-dark);
-            border: 2px solid #a7f3d0;
-            padding: 22px 20px;
-            border-radius: 18px;
-            font-size: 1.15rem;
-            font-weight: 700;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            box-shadow: var(--shadow);
-        }
-
-        .main-btn i.icon-main {
-            font-size: 1.8rem;
-            color: var(--primary-color);
-        }
-
-        .main-btn:hover {
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: #ffffff;
-            border-color: transparent;
-            transform: translateY(-3px);
-        }
-
-        .main-btn:hover i.icon-main {
-            color: #ffffff;
-        }
-
-        /* صفحات الأقسام المستقلة */
-        .section-page {
-            display: none;
-            background: var(--card-bg);
-            padding: 25px;
-            border-radius: 24px;
-            box-shadow: var(--shadow);
-            border: 1px solid #ccfbf1;
-            animation: fadeIn 0.4s ease-in-out;
-        }
-
-        .section-page.active {
-            display: block;
-        }
-
-        .back-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background-color: #e0f2fe;
-            color: #0369a1;
-            padding: 8px 18px;
-            border-radius: 20px;
-            border: none;
-            font-weight: 700;
-            cursor: pointer;
-            margin-bottom: 20px;
-            transition: 0.3s;
-        }
-
-        .back-btn:hover {
-            background-color: #0369a1;
-            color: #ffffff;
-        }
-
-        .section-title {
-            color: var(--primary-dark);
-            border-bottom: 3px solid #99f6e4;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
-            font-size: 1.5rem;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        /* تنسيقات الصور */
-        .service-img {
-            width: 100%;
-            max-height: 320px;
-            object-fit: cover;
-            border-radius: 16px;
-            margin: 15px 0;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-            border: 2px solid #f1f5f9;
-        }
-
-        .img-gallery {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 12px;
-            margin: 15px 0;
-        }
-
-        .img-gallery img {
-            width: 100%;
-            height: 180px;
-            object-fit: cover;
-            border-radius: 12px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-            border: 2px solid #f1f5f9;
-        }
-
-        /* بطاقات المحتوى */
-        .grid-cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 15px;
-            margin-top: 20px;
-        }
-
-        .card {
-            border: 1px solid #e2e8f0;
-            border-radius: 16px;
-            padding: 18px;
-            background: #f8fafc;
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            border-color: #99f6e4;
-            background: #ffffff;
-        }
-
-        .card h4 {
-            color: var(--secondary-color);
-            margin-bottom: 8px;
-            font-size: 1.05rem;
-        }
-
-        .devices-box {
-            background: #f0fdf4;
-            border-right: 4px solid var(--accent-color);
-            padding: 15px;
-            margin-top: 20px;
-            border-radius: 12px;
-            color: #166534;
-        }
-
-        .devices-box h4 {
-            color: #15803d;
-            margin-bottom: 6px;
-        }
-
-        /* أزرار التواصل */
-        .cta-buttons {
-            display: flex;
-            gap: 12px;
-            justify-content: center;
-            flex-wrap: wrap;
-            margin-top: 25px;
-        }
-
-        .cta-btn {
-            padding: 12px 22px;
-            border-radius: 30px;
-            text-decoration: none;
-            font-weight: 700;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            color: #ffffff;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-        }
-
-        .btn-call { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
-        .btn-whatsapp { background: linear-gradient(135deg, #10b981, #059669); }
-
-        /* الشريط السفلي العائم */
-        .bottom-nav {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            background: #ffffff;
-            box-shadow: 0 -4px 15px rgba(0,0,0,0.06);
-            display: flex;
-            justify-content: space-around;
-            padding: 10px 0;
-            z-index: 1000;
-            border-top: 1px solid #e2e8f0;
-        }
-
-        .bottom-nav a {
-            text-decoration: none;
-            color: #64748b;
-            font-size: 0.8rem;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            font-weight: 700;
-        }
-
-        .bottom-nav a i {
-            font-size: 1.3rem;
-            margin-bottom: 2px;
-        }
-
-        .bottom-nav a.whatsapp-link { color: #10b981; }
-        .bottom-nav a.call-link { color: #2563eb; }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(8px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
+        :root{--primary-color:#0d9488;--primary-dark:#0f766e;--secondary-color:#2563eb;--accent-color:#10b981;--dark-color:#0f172a;--light-bg:#f0f9ff;--card-bg:#fff;--text-main:#1e293b;--shadow:0 10px 20px -5px rgba(13,148,136,.15)}
+        *{box-sizing:border-box;margin:0;padding:0;font-family:'Tajawal',sans-serif;scroll-behavior:smooth}
+        body{background:linear-gradient(135deg,#e0f2fe 0%,#f0fdf4 100%);color:var(--text-main);line-height:1.7;padding-bottom:90px}
+        header{background:linear-gradient(135deg,#0f766e,#1e40af);color:#fff;text-align:center;padding:30px 20px;border-bottom-left-radius:25px;border-bottom-right-radius:25px;box-shadow:0 8px 25px rgba(15,118,110,.25)}
+        .header-logo{width:200px;height:200px;object-fit:cover;border-radius:50%;border:3px solid rgba(255,255,255,.8);margin-bottom:12px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+        header h1{font-size:1.9rem;margin-bottom:5px;font-weight:800;color:#f0fdf4}
+        header .sub-brand{font-size:1.2rem;font-weight:700;color:#a7f3d0;margin-bottom:6px}
+        header p{font-size:.95rem;opacity:.9}
+        .badge-container{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:15px}.badge{background:rgba(255,255,255,.2);backdrop-filter:blur(5px);padding:6px 16px;border-radius:20px;font-size:.88rem;border:1px solid rgba(255,255,255,.3)}
+        .container{max-width:1000px;margin:20px auto;padding:0 15px}#main-menu{display:block;animation:fadeIn .4s ease-in-out}.menu-title{text-align:center;margin-bottom:20px;color:var(--primary-dark);font-size:1.3rem;font-weight:700}
+        .nav-buttons{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}.main-btn{background:var(--card-bg);color:var(--primary-dark);border:2px solid #a7f3d0;padding:22px 20px;border-radius:18px;font-size:1.15rem;font-weight:700;cursor:pointer;transition:all .3s ease;display:flex;align-items:center;justify-content:space-between;box-shadow:var(--shadow)}
+        .main-btn i.icon-main{font-size:1.8rem;color:var(--primary-color)}.main-btn:hover{background:linear-gradient(135deg,var(--primary-color),var(--secondary-color));color:#fff;border-color:transparent;transform:translateY(-3px)}.main-btn:hover i.icon-main{color:#fff}
+        .section-page{display:none;background:var(--card-bg);padding:25px;border-radius:24px;box-shadow:var(--shadow);border:1px solid #ccfbf1;animation:fadeIn .4s ease-in-out}.section-page.active{display:block}
+        .back-btn{display:inline-flex;align-items:center;gap:8px;background-color:#e0f2fe;color:#0369a1;padding:8px 18px;border-radius:20px;border:none;font-weight:700;cursor:pointer;margin-bottom:20px;transition:.3s}.back-btn:hover{background-color:#0369a1;color:#fff}
+        .section-title{color:var(--primary-dark);border-bottom:3px solid #99f6e4;padding-bottom:10px;margin-bottom:20px;font-size:1.5rem;display:flex;align-items:center;gap:10px}
+        .service-img{width:100%;max-height:320px;object-fit:cover;border-radius:16px;margin:15px 0;box-shadow:0 4px 12px rgba(0,0,0,.08);border:2px solid #f1f5f9}
+        .img-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:15px 0}.img-gallery img{width:100%;height:180px;object-fit:cover;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.06);border:2px solid #f1f5f9}
+        .grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px;margin-top:20px}.card{border:1px solid #e2e8f0;border-radius:16px;padding:18px;background:#f8fafc;transition:.3s}.card:hover{border-color:#99f6e4;background:#fff}.card h4{color:var(--secondary-color);margin-bottom:8px;font-size:1.05rem}
+        .devices-box{background:#f0fdf4;border-right:4px solid var(--accent-color);padding:15px;margin-top:20px;border-radius:12px;color:#166534}.devices-box h4{color:#15803d;margin-bottom:6px}
+        .cta-buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:25px}.cta-btn{padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-flex;align-items:center;gap:8px;color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.1)}.btn-call{background:linear-gradient(135deg,#2563eb,#1d4ed8)}.btn-whatsapp{background:linear-gradient(135deg,#10b981,#059669)}.btn-facebook{background:linear-gradient(135deg,#1877f2,#0b5fcc)}.btn-instagram{background:linear-gradient(135deg,#e1306c,#833ab4)}.btn-channel{background:linear-gradient(135deg,#25d366,#128c7e)}
+        .bottom-nav{position:fixed;bottom:0;left:0;width:100%;background:#fff;box-shadow:0 -4px 15px rgba(0,0,0,.06);display:flex;justify-content:space-around;padding:10px 0;z-index:1000;border-top:1px solid #e2e8f0}.bottom-nav a{text-decoration:none;color:#64748b;font-size:.8rem;display:flex;flex-direction:column;align-items:center;font-weight:700}.bottom-nav a i{font-size:1.3rem;margin-bottom:2px}.bottom-nav a.whatsapp-link{color:#10b981}.bottom-nav a.call-link{color:#2563eb}
+        @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
     </style>
 </head>
 <body>
-
-    <!-- الهيدر الرئيسي مع الشعار -->
     <header>
-        <img src="logo.png" alt="Vital Care Logo" class="header-logo">
+        <img src="logo.png" alt="شعار Vital Care تمريض منزلي سوهاج" class="header-logo">
         <h1>Vital Care</h1>
-        <p>تمريض منزلي . جهاز الفاك . قرح الفراش . حجامة في سوهاج</p>
+        <div class="sub-brand">تمريض منزلي سوهاج</div>
+        <p>تمريض منزلي . العناية بالجروح وجهاز الفاك . الحجامة . المساج . الإبر الصينية</p>
         <div class="badge-container">
+            <span class="badge"><i class="fa-solid fa-user-doctor"></i> مستر أحمد أبو كامل</span>
             <span class="badge"><i class="fa-solid fa-house-medical"></i> زيارات منزلية</span>
-            <span class="badge"><i class="fa-solid fa-user-nurse"></i> عناية متخصصة</span>
+            <span class="badge"><i class="fa-solid fa-award"></i> خبرة منذ 2010</span>
         </div>
     </header>
 
     <div class="container">
-
-        <!-- القائمة الرئيسية -->
         <div id="main-menu">
             <h3 class="menu-title">اختر القسم المطلوب استعراضه:</h3>
             <div class="nav-buttons">
-                <button class="main-btn" onclick="openFullPage('cupping-page')">
-                    <span><i class="fa-solid fa-staff-snake icon-main"></i> قسم الحجامة والمساج</span>
-                    <i class="fa-solid fa-chevron-left"></i>
-                </button>
-                <button class="main-btn" onclick="openFullPage('nursing-page')">
-                    <span><i class="fa-solid fa-user-nurse icon-main"></i> التمريض والعناية بالجروح</span>
-                    <i class="fa-solid fa-chevron-left"></i>
-                </button>
-                <button class="main-btn" onclick="openFullPage('pt-page')">
-                    <span><i class="fa-solid fa-crutch icon-main"></i> التأهيل الحركي</span>
-                    <i class="fa-solid fa-chevron-left"></i>
-                </button>
+                <button class="main-btn" onclick="openFullPage('nursing-page')"><span><i class="fa-solid fa-user-nurse icon-main"></i> التمريض والعناية بالجروح</span><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="main-btn" onclick="openFullPage('cupping-page')"><span><i class="fa-solid fa-fire-flame-curved icon-main"></i> الحجامة</span><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="main-btn" onclick="openFullPage('massage-page')"><span><i class="fa-solid fa-hands icon-main"></i> المساج</span><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="main-btn" onclick="openFullPage('acupuncture-page')"><span><i class="fa-solid fa-syringe icon-main"></i> الإبر الصينية</span><i class="fa-solid fa-chevron-left"></i></button>
             </div>
-
             <div class="cta-buttons">
-                <a href="tel:01060247673" class="cta-btn btn-call">
-                    <i class="fa-solid fa-phone"></i> اتصال مباشر: 01060247673
-                </a>
-                <a href="https://wa.me/201060247673" target="_blank" class="cta-btn btn-whatsapp">
-                    <i class="fa-brands fa-whatsapp"></i> تواصل عبر الواتساب
-                </a>
+                <a href="tel:01060247673" class="cta-btn btn-call"><i class="fa-solid fa-phone"></i> اتصال مباشر: 01060247673</a>
+                <a href="https://wa.me/201060247673" target="_blank" rel="noopener" class="cta-btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> تواصل عبر الواتساب</a>
+                <a href="https://www.facebook.com/profile.php?id=61597156456032" target="_blank" rel="noopener noreferrer" class="cta-btn btn-facebook"><i class="fa-brands fa-facebook-f"></i> صفحة فيسبوك</a>
+                <a href="https://www.instagram.com/ahmedkamel1185/" target="_blank" rel="noopener noreferrer" class="cta-btn btn-instagram"><i class="fa-brands fa-instagram"></i> إنستجرام</a>
+                <a href="https://whatsapp.com/channel/0029Vb9NiRn1NCrMCkF1gV10" target="_blank" rel="noopener noreferrer" class="cta-btn btn-channel"><i class="fa-brands fa-whatsapp"></i> قناة واتساب</a>
             </div>
         </div>
 
-        <!-- 1. قسم الحجامة والمساج -->
-        <div id="cupping-page" class="section-page">
-            <button class="back-btn" onclick="showMainMenu()">
-                <i class="fa-solid fa-arrow-right"></i> العودة للقائمة الرئيسية
-            </button>
-            
-            <h2 class="section-title"><i class="fa-solid fa-fire-flame-curved"></i> قسم الحجامة والمساج</h2>
-            <p>نقدم كافة أنواع الحجامة والتدليك العلاجي بأحدث الطرق المعقمة والآمنة:</p>
-            
-            <img src="cupping.jpg" alt="قسم الحجامة والمساج" class="service-img">
-
-            <div class="grid-cards">
-                <div class="card">
-                    <h4><i class="fa-solid fa-circle-check"></i> الحجامة الدموية والوقائية</h4>
-                    <p>لتنقية الدم، استعادة النشاط، وتخفيف آلام الظهر والصداع المزمن.</p>
-                </div>
-                <div class="card">
-                    <h4><i class="fa-solid fa-circle-check"></i> الحجامة الجافة والمتزحلقة</h4>
-                    <p>جلسات المساج بالزيوت الطبيعية لفك التشنجات العضلية والتوتر.</p>
-                </div>
-            </div>
-
-            <div class="devices-box">
-                <h4><i class="fa-solid fa-bolt"></i> الأجهزة المتاحة بالجلسة:</h4>
-                <p>• استخدام جهاز <strong>Gun Massage (جن مساج)</strong> لإرخاء العضلات العميقة قبل الحجامة.</p>
-            </div>
-
-            <div class="cta-buttons">
-                <a href="https://wa.me/201060247673" class="cta-btn btn-whatsapp" target="_blank">
-                    <i class="fa-brands fa-whatsapp"></i> حجز جلسة حجامة
-                </a>
-            </div>
-        </div>
-
-        <!-- 2. قسم التمريض والعناية بالجروح -->
+        <!-- 1. قسم التمريض والعناية بالجروح -->
         <div id="nursing-page" class="section-page">
-            <button class="back-btn" onclick="showMainMenu()">
-                <i class="fa-solid fa-arrow-right"></i> العودة للقائمة الرئيسية
-            </button>
-
-            <h2 class="section-title"><i class="fa-solid fa-bandage"></i> قسم التمريض والعناية بالجروح</h2>
-            <p>خدمات تمريضية منزلية احترافية ومتابعة دقيقة لغيار الجروح وجهاز الفاك:</p>
-
-            <img src="تمريض منزلي.jpg" alt="تمريض منزلي" class="service-img">
-
+            <button class="back-btn" onclick="showMainMenu()"><i class="fa-solid fa-arrow-right"></i> العودة للقائمة الرئيسية</button>
+            <h2 class="section-title"><i class="fa-solid fa-bandage"></i> التمريض والعناية بالجروح</h2>
+            <p>خدمات تمريضية منزلية ومتابعة للحالة وفق الخطة العلاجية وتعليمات الطبيب:</p>
+            <img src="تمريض منزلي.jpg" alt="رعاية وتمريض منزلي" class="service-img">
             <div class="img-gallery">
-                <img src="غيار١.jpg" alt="غيار الجروح 1">
-                <img src="غيار٢.jpg" alt="غيار الجروح 2">
-                <img src="غيار٣.jpg" alt="غيار الجروح 3">
+                <img src="غيار١.jpg" alt="العناية بغيار الجروح"><img src="غيار٢.jpg" alt="متابعة الجروح"><img src="غيار٣.jpg" alt="مستلزمات غيار الجروح">
             </div>
-
             <div class="grid-cards">
-                <div class="card">
-                    <h4><i class="fa-solid fa-notes-medical"></i> الغيار على الجروح</h4>
-                    <p>العناية بجروح العمليات الجراحية، والقدم السكري بطرق معقمة.</p>
-                </div>
-                <div class="card">
-                    <h4><i class="fa-solid fa-pump-medical"></i> متابعة جهاز الفاك (VAC)</h4>
-                    <p>تطبيق وتقنية الضغط السلبي للمساعدة في الالتئام السريع للجروح المعقدة.</p>
-                </div>
+                <div class="card"><h4><i class="fa-solid fa-notes-medical"></i> الغيار على الجروح</h4><p>العناية بجروح العمليات الجراحية والجروح المزمنة وقرح الفراش والقدم السكري، مع الالتزام بالتقنيات المناسبة ومكافحة العدوى.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-pump-medical"></i> متابعة جهاز الفاك (VAC)</h4><p>متابعة ضمادات وجهاز الضغط السلبي للجروح وفق تقييم الحالة وخطة الطبيب المعالج.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-droplet"></i> تركيب المحاليل الوريدية</h4><p>تركيب ومتابعة المحاليل الوريدية عند وجود وصفة أو تعليمات طبية واضحة، وبعد التأكد من ملاءمتها للحالة.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-pills"></i> إعطاء العلاج</h4><p>إعطاء الأدوية الموصوفة طبيًا بالطريقة والجرعة والتوقيت المحدد، مع الالتزام بتعليمات الطبيب والتحقق من الدواء والحساسية.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-syringe"></i> الحقن والرعاية التمريضية</h4><p>الحقن العضلي والوريدي وتركيب الكانيولا وفق الوصفة الطبية وضمن نطاق الممارسة المهنية.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-house-medical"></i> الرعاية المنزلية</h4><p>متابعة الحالات بعد العمليات، ومساعدة المرضى وكبار السن في احتياجات الرعاية التمريضية المنزلية.</p></div>
             </div>
-
-            <div class="cta-buttons">
-                <a href="tel:01060247673" class="cta-btn btn-call">
-                    <i class="fa-solid fa-phone"></i> طلب زيارة تمريضية
-                </a>
-            </div>
+            <div class="cta-buttons"><a href="tel:01060247673" class="cta-btn btn-call"><i class="fa-solid fa-phone"></i> طلب زيارة تمريضية</a><a href="https://wa.me/201060247673" class="cta-btn btn-whatsapp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> واتساب</a></div>
         </div>
 
-        <!-- 3. قسم العلاج الطبيعي والتأهيل -->
-        <div id="pt-page" class="section-page">
-            <button class="back-btn" onclick="showMainMenu()">
-                <i class="fa-solid fa-arrow-right"></i> العودة للقائمة الرئيسية
-            </button>
-
-            <h2 class="section-title"><i class="fa-solid fa-person-walking-with-cane"></i> قسم التأهيل</h2>
-            <p>برامج تأهيل حركي شاملة للزيارات المنزلية:</p>
-
-            <img src="طبيعي.jpg" alt="العلاج الطبيعي والتأهيل" class="service-img">
-
+        <!-- 2. قسم الحجامة -->
+        <div id="cupping-page" class="section-page">
+            <button class="back-btn" onclick="showMainMenu()"><i class="fa-solid fa-arrow-right"></i> العودة للقائمة الرئيسية</button>
+            <h2 class="section-title"><i class="fa-solid fa-fire-flame-curved"></i> الحجامة</h2>
+            <p>التعريف بأنواع الحجامة والجلسات المتاحة، مع الاهتمام بالنظافة ومكافحة العدوى واستخدام أدوات أحادية الاستخدام حيث يلزم.</p>
+            <img src="cupping.jpg" alt="جلسة الحجامة" class="service-img">
             <div class="grid-cards">
-                <div class="card">
-                    <h4><i class="fa-solid fa-brain"></i> تأهيل حالات الجلطات الدماغية</h4>
-                    <p>برامج لاستعادة التوازن والحركة وتقوية العضلات المتأثرة بالجلطة.</p>
-                </div>
-                <div class="card">
-                    <h4><i class="fa-solid fa-bone"></i> تأهيل الغضروف والعمود الفقري</h4>
-                    <p>ما بعد جراحات العمود الفقري والانزلاق الغضروفي للعودة للحياة الطبيعية.</p>
-                </div>
+                <div class="card"><h4><i class="fa-solid fa-circle-check"></i> الحجامة الرطبة (الدامية)</h4><p>تعتمد على إحداث خدوش سطحية دقيقة بعد الشفط. تحتاج إلى احتياطات صارمة لمكافحة العدوى وتقييم ملاءمة الحالة قبل إجرائها.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-circle-check"></i> الحجامة الجافة</h4><p>تعتمد على وضع الكؤوس لإحداث شفط موضعي دون تشريط أو إخراج دم.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-circle-check"></i> الحجامة المتزحلقة</h4><p>تحريك الكأس على الجلد باستخدام مادة مناسبة لتسهيل الانزلاق، مع تجنب المناطق المصابة أو المتهيجة.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-fire"></i> الفوطة النارية</h4><p>أسلوب تقليدي يُستخدم فيه مصدر حرارة لتهيئة الكأس قبل وضعه. يجب أن يتم بحذر شديد وعلى يد متمرس لتجنب الحروق، ولا يُستخدم عند وجود موانع أو مخاطر.</p></div>
             </div>
-
-            <div class="devices-box">
-                <h4><i class="fa-solid fa-microchip"></i> الأجهزة المستخدمة:</h4>
-                <p>• جهاز <strong>Healthytronic (هيلثي ترونيك)</strong> للتحفيز الكهربائي وتقوية العضلات.</p>
-                <p>• جهاز <strong>Gun Massage (مسدس المساج)</strong> لفك التصاقات الأنسجة.</p>
-            </div>
-
-            <div class="cta-buttons">
-                <a href="https://wa.me/201060247673" class="cta-btn btn-whatsapp" target="_blank">
-                    <i class="fa-brands fa-whatsapp"></i> استشارة وحجز جلسة
-                </a>
-            </div>
+            <div class="devices-box"><h4><i class="fa-solid fa-shield-heart"></i> احتياطات السلامة</h4><p>يتم تقييم الحالة أولًا، ولا تُجرى الحجامة عند وجود موانع طبية. لا تُعد الحجامة بديلًا عن التشخيص أو العلاج الطبي، ولا نضمن علاج مرض بعينه.</p></div>
+            <div class="cta-buttons"><a href="https://wa.me/201060247673" class="cta-btn btn-whatsapp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> الاستفسار عن جلسة الحجامة</a></div>
         </div>
 
+        <!-- 3. قسم المساج -->
+        <div id="massage-page" class="section-page">
+            <button class="back-btn" onclick="showMainMenu()"><i class="fa-solid fa-arrow-right"></i> العودة للقائمة الرئيسية</button>
+            <h2 class="section-title"><i class="fa-solid fa-hands"></i> المساج</h2>
+            <p>جلسات مساج واسترخاء للأنسجة والعضلات، مع اختيار الأسلوب المناسب حسب حالة الشخص وتجنب المناطق المصابة.</p>
+            <img src="طبيعي.jpg" alt="جلسة مساج" class="service-img">
+            <div class="grid-cards">
+                <div class="card"><h4><i class="fa-solid fa-hand-sparkles"></i> المساج الاسترخائي</h4><p>حركات تدليك لطيفة للمساعدة على الاسترخاء وتقليل الشعور بالتوتر العضلي.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-person-rays"></i> مساج العضلات</h4><p>تقنيات تدليك للعضلات المشدودة بما يتناسب مع تحمل الشخص وتقييم حالته.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-bolt"></i> مسدس المساج (Gun Massage)</h4><p>قد يُستخدم لتدليك بعض المجموعات العضلية بضغط ومدة مناسبين، مع تجنب العظام والمفاصل والمناطق المصابة.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-person-walking"></i> تدليك بعد الإجهاد</h4><p>جلسات موجهة لتخفيف الإحساس بالإجهاد العضلي بعد النشاط، وليست بديلًا عن تقييم الإصابة أو علاجها.</p></div>
+            </div>
+            <div class="devices-box"><h4><i class="fa-solid fa-circle-info"></i> تنبيه</h4><p>يُتجنب المساج عند وجود إصابة حادة أو تورم غير مفسر أو اشتباه جلطة أو التهاب أو كسر، وتُطلب المشورة الطبية عند الشك.</p></div>
+            <div class="cta-buttons"><a href="https://wa.me/201060247673" class="cta-btn btn-whatsapp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> استفسار وحجز جلسة</a></div>
+        </div>
+
+        <!-- 4. قسم الإبر الصينية -->
+        <div id="acupuncture-page" class="section-page">
+            <button class="back-btn" onclick="showMainMenu()"><i class="fa-solid fa-arrow-right"></i> العودة للقائمة الرئيسية</button>
+            <h2 class="section-title"><i class="fa-solid fa-syringe"></i> الإبر الصينية</h2>
+            <p>الوخز بالإبر الصينية أسلوب تكميلي تُستخدم فيه إبر دقيقة جدًا في نقاط محددة. تختلف الاستجابة من شخص لآخر، ويجب أن يسبق الجلسة تقييم مناسب للحالة.</p>
+            <img src="ابر صينية.jpg" alt="الإبر الصينية والوخز بالإبر" class="service-img">
+            <div class="grid-cards">
+                <div class="card"><h4><i class="fa-solid fa-person-circle-check"></i> المساعدة في بعض أنواع الألم</h4><p>قد تساعد بعض الأشخاص في تخفيف أنواع معينة من الألم، مثل بعض آلام الظهر والرقبة والركبة، كوسيلة تكميلية وفق التقييم الطبي.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-person-rays"></i> تخفيف الشد العضلي</h4><p>قد يشعر بعض الأشخاص بتحسن في التوتر أو الشد العضلي، وتختلف النتائج حسب السبب والحالة.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-moon"></i> الاسترخاء وجودة الحياة</h4><p>قد تساعد الجلسة بعض الأشخاص على الاسترخاء وتحسين الشعور العام، لكن الأدلة تختلف باختلاف الاستخدام.</p></div>
+                <div class="card"><h4><i class="fa-solid fa-notes-medical"></i> الاستخدام التكميلي</h4><p>يمكن بحث استخدامها كعامل مساعد لبعض الأعراض بجانب الخطة العلاجية الأساسية، ولا تحل محل الأدوية أو العلاج الموصوف.</p></div>
+            </div>
+            <div class="devices-box"><h4><i class="fa-solid fa-shield-heart"></i> السلامة أولًا</h4><p>تُستخدم إبر معقمة أحادية الاستخدام، مع مراعاة موانع الاستعمال ومراجعة الطبيب عند وجود اضطرابات نزف أو استخدام مميعات الدم أو الحمل أو حالات صحية خاصة. لا تُستخدم الإبر الصينية لعلاج الشلل أو الأمراض الخطيرة دون إشراف طبي، ولا توجد ضمانات للشفاء.</p></div>
+            <div class="cta-buttons"><a href="https://wa.me/201060247673" class="cta-btn btn-whatsapp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> الاستفسار عن جلسة الإبر الصينية</a></div>
+        </div>
     </div>
 
-    <!-- تزييل الفوتر (مع أزرار تواصل واتساب نوفا وزر الانتقال لموقع نوفا ويب تكنولوجي) -->
-    <footer style="background: #0f172a; color: #ffffff; padding: 35px 20px; text-align: center; margin-top: 50px; border-top: 4px solid #0d9488;">
-        <div style="max-width: 1000px; margin: 0 auto;">
-            <p style="color: #38bdf8; font-size: 1.1rem; margin-bottom: 10px; font-weight: 700;">Nova Web Technology</p>
-            <p style="color: #94a3b8; font-size: 0.95rem; margin-bottom: 20px;">تصميم وتطوير المواقع والحلول الرقمية وتطبيقات الويب الذكية.</p>
-            
-            <!-- أزرار التواصل الخاصة بنوفا (واتساب + زر زيارة موقع نوفا) -->
-            <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 20px;">
-                <a href="https://wa.me/201224151556" target="_blank" style="background: #25d366; color: #ffffff; padding: 12px 24px; border-radius: 30px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; font-size: 0.95rem; box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);">
-                    <i class="fa-brands fa-whatsapp" style="font-size: 1.2rem;"></i> واتساب نوفا ويب
-                </a>
-                <a href="https://novaweb-tech.github.io/Nova/" target="_blank" style="background: #2563eb; color: #ffffff; padding: 12px 24px; border-radius: 30px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; font-size: 0.95rem; box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);">
-                    <i class="fa-solid fa-globe" style="font-size: 1.2rem;"></i> زيارة موقع Nova Web Technology 
-                </a>
+    <!-- الفوتر الأصلي وروابط Nova محفوظة -->
+    <footer style="background:#0f172a;color:#fff;padding:35px 20px;text-align:center;margin-top:50px;border-top:4px solid #0d9488;">
+        <div style="max-width:1000px;margin:0 auto;">
+            <p style="color:#38bdf8;font-size:1.1rem;margin-bottom:10px;font-weight:700;">Nova Web Technology</p>
+            <p style="color:#94a3b8;font-size:.95rem;margin-bottom:20px;">تصميم وتطوير المواقع والحلول الرقمية وتطبيقات الويب الذكية.</p>
+            <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:20px;">
+                <a href="https://wa.me/201224151556" target="_blank" rel="noopener" style="background:#25d366;color:#fff;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-flex;align-items:center;gap:8px;font-size:.95rem;box-shadow:0 4px 10px rgba(37,211,102,.3);"><i class="fa-brands fa-whatsapp" style="font-size:1.2rem;"></i> واتساب نوفا ويب</a>
+                <a href="https://novaweb-tech.github.io/Nova/" target="_blank" rel="noopener" style="background:#2563eb;color:#fff;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-flex;align-items:center;gap:8px;font-size:.95rem;box-shadow:0 4px 10px rgba(37,99,235,.3);"><i class="fa-solid fa-globe" style="font-size:1.2rem;"></i> زيارة موقع Nova Web Technology</a>
             </div>
-
-            <p style="color: #64748b; font-size: 0.85rem; border-top: 1px solid #1e293b; padding-top: 15px; margin-top: 15px;">
-                جميع الحقوق محفوظة &copy; 2026 <strong>Nova Web Technology</strong> | تطوير وبرمجة الموقع
-            </p>
+            <p style="color:#64748b;font-size:.85rem;border-top:1px solid #1e293b;padding-top:15px;margin-top:15px;">جميع الحقوق محفوظة &copy; 2026 <strong>Nova Web Technology</strong> | تطوير وبرمجة الموقع</p>
         </div>
     </footer>
 
-    <!-- الشريط السفلي العائم للجوال -->
     <div class="bottom-nav">
-        <a href="javascript:void(0)" onclick="showMainMenu()">
-            <i class="fa-solid fa-house"></i>
-            <span>الرئيسية</span>
-        </a>
-        <a href="tel:01060247673" class="call-link">
-            <i class="fa-solid fa-phone-volume"></i>
-            <span>اتصال</span>
-        </a>
-        <a href="https://wa.me/201060247673" target="_blank" class="whatsapp-link">
-            <i class="fa-brands fa-whatsapp"></i>
-            <span>واتساب</span>
-        </a>
+        <a href="javascript:void(0)" onclick="showMainMenu()"><i class="fa-solid fa-house"></i><span>الرئيسية</span></a>
+        <a href="tel:01060247673" class="call-link"><i class="fa-solid fa-phone-volume"></i><span>اتصال</span></a>
+        <a href="https://wa.me/201060247673" target="_blank" rel="noopener" class="whatsapp-link"><i class="fa-brands fa-whatsapp"></i><span>واتساب</span></a>
     </div>
 
-    <!-- جافاسكريبت للتحكم بالصفحات -->
     <script>
         function openFullPage(pageId) {
             document.getElementById('main-menu').style.display = 'none';
@@ -537,7 +175,6 @@
             document.getElementById(pageId).classList.add('active');
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
-
         function showMainMenu() {
             const pages = document.querySelectorAll('.section-page');
             pages.forEach(page => page.classList.remove('active'));
